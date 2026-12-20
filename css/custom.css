@@ -1,0 +1,72 @@
+::-moz-selection {
+  background: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+}
+
+::selection {
+  background: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+}
+
+body {
+  font-size: 14px;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  background-color: hsl(0, 0%, 8%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+}
+
+.box {
+  background-color: hsl(0, 0%, 12%);
+  padding: 40px;
+  border-radius: 0.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  max-width: 384px;
+  color: hsl(0, 0%, 100%);
+  margin: 0px 10px;
+}
+.box figure {
+  margin: 0;
+}
+.box figure img {
+  border-radius: 100px;
+  width: 88px;
+  height: 88px;
+}
+.box h1 {
+  font-weight: 700;
+}
+.box h3 {
+  color: hsl(75, 94%, 57%);
+  margin: 0;
+}
+.box p {
+  color: hsl(0, 0%, 80%);
+}
+.box a {
+  color: hsl(0, 0%, 100%);
+  text-decoration: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  background-color: hsl(0, 0%, 20%);
+  width: 100%;
+  text-align: center;
+  padding: 13px 10px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+.box a:last-child {
+  margin-bottom: 0;
+}
+.box a:hover {
+  transition: all 0.3s ease-in-out;
+  color: hsl(0, 0%, 8%);
+  background-color: hsl(75, 94%, 57%);
+}/*# sourceMappingURL=custom.css.map */
