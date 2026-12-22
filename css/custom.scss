@@ -3,12 +3,15 @@ $white: hsl(0, 0%, 100%);
 $grey-700: hsl(0, 0%, 20%);
 $grey-800: hsl(0, 0%, 12%);
 $grey-900: hsl(0, 0%, 8%);
+*,::before, ::after {
+    box-sizing: border-box;
+}
 ::selection{
     background: $green;
     color:$grey-900;
 }
 body {
-    font-size:14px;
+    font-size:1rem;
     margin:0;
     font-family: "Inter", sans-serif;
     font-weight: 400;
@@ -20,43 +23,49 @@ body {
 }
 .box {
     background-color: $grey-800;
-    padding:40px;
+    padding:2.5rem;
     border-radius: 0.8rem;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    max-width: 384px;
+    width: 384px;
     color:$white;
-    margin: 0px 10px;
+    margin: 0rem 0.625rem;
     figure {
         margin:0;
         img {
-            border-radius: 100px;
-            width: 88px;
-            height: 88px;
+            border-radius: 6.25rem;
+            width: 5.5rem;
+            height: 5.5rem;
         }
     }
     h1 {
-        font-weight: 700;
+        font-weight: 600;
+        font-size: 1.5rem;
     }
     h3 {
         color: $green;
         margin:0;
+        font-size: 0.85rem;
+        font-weight: 600;
     }
     p {
         color: lighten($grey-700, 60%);
+        font-size: 0.9rem;
+        margin: 1.8rem 0rem;
     }
     a {
         color: $white;
         text-decoration: none;
-        border-radius: 5px;
-        margin-bottom:10px;
+        border-radius: 0.3125rem;
+        margin-bottom: 0.9375rem;
         background-color: $grey-700;
         width: 100%;
         text-align: center;
-        padding: 13px 10px;
+        padding: 0.88rem;
         font-weight: 600;
+        font-size: 0.9rem;
         transition: all 0.3s ease-in-out;
         &:last-child {
             margin-bottom: 0;
